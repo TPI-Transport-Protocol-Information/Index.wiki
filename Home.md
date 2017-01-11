@@ -1,5 +1,6 @@
 # **TPI - Transport Protocol Information**
 
+***
 ## **Hardware**
 
 ### **Inputs**
@@ -14,6 +15,7 @@
 
 ### **Control**
 
+***
 ## **Software**
 
 ### **Protocol Definition**
