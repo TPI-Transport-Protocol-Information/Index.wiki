@@ -1,2 +1,0 @@
-# **TPI - Transport Protocol Information**
-
